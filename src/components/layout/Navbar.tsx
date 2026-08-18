@@ -45,7 +45,7 @@ export function Navbar() {
     >
       <div className="container-max flex h-14 items-center justify-between gap-3 px-4 sm:h-16 sm:px-6 lg:h-[4.5rem] lg:px-8">
         <Link to="/" className="flex min-w-0 shrink items-center" aria-label={siteConfig.businessName}>
-          <Logo height={36} className="max-w-[150px] sm:max-w-[200px] sm:h-11 lg:max-w-[240px]" />
+          <Logo height={52} />
         </Link>
 
         <nav className="hidden items-center gap-0.5 lg:flex">

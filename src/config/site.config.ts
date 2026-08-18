@@ -9,7 +9,7 @@ export const siteConfig = {
   tagline: 'The AI-Powered WhatsApp Platform Built for Modern Businesses',
   logo: {
     text: 'Vyapar Konnect',
-    src: '/logo.png',
+    src: '/logo.png?v=6',
     alt: 'Vyapar Konnect — vyaparkonnect.com',
   },
   heroImage: {
@@ -72,7 +72,7 @@ export const siteConfig = {
   urls: {
     website: 'https://vyaparkonnect.com',
     login: 'https://app.vyaparkonnect.com/login',
-    demo: 'https://vyaparkonnect.com/book-demo',
+    demo: '/book-demo',
     trial: 'https://app.vyaparkonnect.com/signup',
   },
 

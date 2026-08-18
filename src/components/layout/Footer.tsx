@@ -19,7 +19,7 @@ export function Footer() {
         <div className="mb-10 grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <Link to="/" className="mb-4 inline-block" aria-label={siteConfig.businessName}>
-              <Logo height={56} className="max-w-[220px]" />
+              <Logo height={72} />
             </Link>
             <p className="mb-6 max-w-sm text-sm text-[var(--fg-muted)]">
               AI-powered WhatsApp Business API, automation, CRM and customer engagement — built for

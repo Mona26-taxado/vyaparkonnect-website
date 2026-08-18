@@ -35,7 +35,7 @@ export function Hero() {
             transition={{ duration: 0.55, delay: 0.2 }}
             className="mt-6 flex w-full flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center"
           >
-            <Button size="lg" href={siteConfig.urls.demo} className="min-h-12 w-full sm:w-auto">
+            <Button size="lg" href="/book-demo" className="min-h-12 w-full sm:w-auto">
               {hero.primaryCta}
               <ArrowRight size={18} />
             </Button>
